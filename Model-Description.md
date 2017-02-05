@@ -8,7 +8,7 @@ This page describes the organization of an ExPEM-type model. Each model is defin
 ### 1. Structure
 The structure of an ExPEM-type model is described by an XML tree. For example, a model with one downstream sector made up of three upstream sectors would be defined as:
 ```XML
-<!--- ModelDescription.xml --->
+<!--- ModelStructure.xml --->
 <?xml version="1.0" encoding="UTF-8"?>
 <downstream1>
   <upstream1 />
@@ -18,7 +18,7 @@ The structure of an ExPEM-type model is described by an XML tree. For example, a
 ```
 If each upstream sector was itself made up of two upstream sectors, then:
 ```XML
-<!--- ModelDescription.xml --->
+<!--- ModelStructure.xml --->
 <?xml version="1.0" encoding="UTF-8"?>
 <Downstream1>
   <Upstream1 />
@@ -49,6 +49,9 @@ These models are parsed in document-order, meaning:
 ### 2. Data
 Data is read into the model from a delimited file that (1) contains a header row, and (2) follows the document-order described above. A data file containing prices and market shares would be formatted as: 
 ```
+ModelData.csv
+```
+```
 Price,MarketShare
 1.0,1.00
 1.0,0.25
@@ -60,4 +63,20 @@ Price,MarketShare
 1.0,0.50
 1.0,0.50
 1.0,0.50
+```
+ModelData.csv will be read into the model, creating:
+```XML
+<!--- ModelStructure.xml + ModelData.xsv --->
+<?xml version="1.0" encoding="UTF-8"?>
+<Downstream1 Price="1.0" MarketShare="1.00" >
+  <Upstream1 Price="1.0" MarketShare="0.25" />
+    <SecondUpstream1 Price="1.0" MarketShare="0.50" />
+    <SecondUpstream2 Price="1.0" MarketShare="0.50" />
+  <Upstream2 Price="1.0" MarketShare="0.25" />
+    <SecondUpstream1 Price="1.0" MarketShare="0.50" />
+    <SecondUpstream2 Price="1.0" MarketShare="0.50" />
+  <Upstream3 Price="1.0" MarketShare="0.50" />
+    <SecondUpstream1 Price="1.0" MarketShare="0.50" />
+    <SecondUpstream2 Price="1.0" MarketShare="0.50" />
+</Downstream1>
 ```
