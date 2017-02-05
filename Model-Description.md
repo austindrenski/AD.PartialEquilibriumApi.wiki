@@ -8,7 +8,7 @@ This page describes the organization of an ExPEM-type model. Each model is defin
 ### 1. Structure
 The structure of an ExPEM-type model is described by an XML tree. For example, a model with one downstream sector made up of three upstream sectors would be defined as:
 ```XML
-<!--- ModelDescription.xml --!>
+<!--- ModelDescription.xml ---!>
 <?xml version="1.0" encoding="UTF-8"?>
 <downstream1>
   <upstream1 />
@@ -18,7 +18,7 @@ The structure of an ExPEM-type model is described by an XML tree. For example, a
 ```
 If each upstream sector was itself made up of two upstream sectors, then:
 ```XML
-<!--- ModelDescription.xml --!>
+<!--- ModelDescription.xml ---!>
 <?xml version="1.0" encoding="UTF-8"?>
 <Downstream1>
   <Upstream1 />
