@@ -15,7 +15,11 @@ The structure of an ExPEM-type model is described by an XML tree. For example, a
 </downstream1>
 ```
 If each upstream sector was itself made up of two upstream sectors, then:
+```XML 
+ModelDescription.xml
+```
 ```XML
+<?xml version="1.0" encoding="UTF-8"?>
 <Downstream1>
   <Upstream1 />
     <SecondUpstream1 />
@@ -43,6 +47,17 @@ These models are parsed in document-order, meaning:
 ```
 
 ### 2. Data
-Data is read into the model from a delimited file that (1) contains a header row, and (2) follows the document-order described above.
-
-
+Data is read into the model from a delimited file that (1) contains a header row, and (2) follows the document-order described above. A data file containing prices and market shares would be formatted as: 
+```
+Price,MarketShare
+1.0,1.00
+1.0,0.25
+1.0,0.50
+1.0,0.50
+1.0,0.25
+1.0,0.50
+1.0,0.50
+1.0,0.50
+1.0,0.50
+1.0,0.50
+```
