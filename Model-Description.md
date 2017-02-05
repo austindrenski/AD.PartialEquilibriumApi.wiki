@@ -1,9 +1,9 @@
 This page describes the organization of an ExPEM-type model. Each model is defined in four components:
 
-1. [Structure](#1-structure)
-2. Data
-3. Equations
-4. Solver
+1. [Structure](https://github.com/austindrenski/AD.PartialEquilibriumApi/wiki/Model-Description#1-structure)
+2. [Data](https://github.com/austindrenski/AD.PartialEquilibriumApi/wiki/Model-Description#1-data)
+3. [Equations](https://github.com/austindrenski/AD.PartialEquilibriumApi/wiki/Model-Description#1-equations)
+4. [Solver](https://github.com/austindrenski/AD.PartialEquilibriumApi/wiki/Model-Description#2-solver)
 
 ### 1. Structure
 The structure of an ExPEM-type model is described by an XML tree. For example, a model with one downstream sector made up of three upstream sectors would be defined as:
