@@ -1,10 +1,9 @@
-## Model description
+This page describes the organization of an ExPEM-type model. Each model is defined in four components:
 
-A model is separated into three components: 
-* Structure
-* Data
-* Equations
-* Solver
+1. [Structure](#1-structure)
+2. Data
+3. Equations
+4. Solver
 
 ### 1. Structure
 The structure of an ExPEM-type model is described by an XML tree. For example, a model with one downstream sector made up of three upstream sectors would be defined as:
