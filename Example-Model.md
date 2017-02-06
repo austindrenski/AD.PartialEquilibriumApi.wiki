@@ -1,5 +1,6 @@
 This example looks at the effect of a 1.0% price shock on one supplier in a sector where four suppliers initially have equal market shares.
 
+## Inputs
 |Parameter                 |Value|
 |:-------------------------|----:|
 |Elasticity of substitution| 4.00|
@@ -10,6 +11,7 @@ This example looks at the effect of a 1.0% price shock on one supplier in a sect
 |Market share              | 0.25|
 |Shock (only Supplier3)    | 0.01|
 
+## Results
 |Supplier |   Price|Price & Shock|
 |:--------|-------:|------------:|
 |Supplier1|1.000000|     1.000000|
