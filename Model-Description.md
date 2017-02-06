@@ -84,7 +84,7 @@ Generating:
 </Downstream1>
 ```
 
-## Equations
+## 3. Functions
 The equations defining a model will vary with application. The AD.PartialEquilibriumApi defines basic functions for aggregating a model similar to the example.
 ```C#
 public static class Program
