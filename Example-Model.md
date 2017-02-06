@@ -1,4 +1,4 @@
-This example looks at the effect of a 1 % price shock on one supplier in a sector where four suppliers initially have equal market shares.
+This example looks at the effect of a 5 % price shock on one supplier in a sector where four suppliers initially have equal market shares.
 * [Inputs](https://github.com/austindrenski/AD.PartialEquilibriumApi/wiki/Example-Model#inputs)
 * [Results](https://github.com/austindrenski/AD.PartialEquilibriumApi/wiki/Example-Model#results)
 * [Code](https://github.com/austindrenski/AD.PartialEquilibriumApi/wiki/Example-Model#code)
@@ -13,7 +13,7 @@ This example looks at the effect of a 1 % price shock on one supplier in a secto
 |Initial price             | 1.00|
 |Current price             | 1.00|
 |Market share              | 0.25|
-|Shock (only Supplier3)    | 0.01|
+|Shock (only Supplier3)    | 0.05|
 
 ## Results
 |Supplier |Price   |Price & Shock|
@@ -142,9 +142,9 @@ namespace AD.PartialEquilibriumApi.Example
             {
                 writer.WriteLine("ElasticityOfSubstitution,ElasticityOfSupply,ElasticityOfDemand,InitialPrice,CurrentPrice,MarketShare,Shock");
                 writer.WriteLine("4,5,-1,1.0,1.0,1.00,0.00");
+                writer.WriteLine("4,5,-1,1.0,1.0,0.25,0.00");
+                writer.WriteLine("4,5,-1,1.0,1.0,0.25,0.00");
                 writer.WriteLine("4,5,-1,1.0,1.0,0.25,0.05");
-                writer.WriteLine("4,5,-1,1.0,1.0,0.25,0.00");
-                writer.WriteLine("4,5,-1,1.0,1.0,0.25,0.00");
                 writer.WriteLine("4,5,-1,1.0,1.0,0.25,0.00");
             }
             return new DelimitedFilePath(csv, ',');
