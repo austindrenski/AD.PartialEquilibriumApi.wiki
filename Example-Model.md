@@ -10,6 +10,13 @@ This example looks at the effect of a 1.0% price shock on one supplier in a sect
 |Market share              | 0.25|
 |Shock (only Supplier3)    | 0.01|
 
+|Supplier |   Price|Price & Shock|
+|:--------|-------:|------------:|
+|Supplier1|1.000000|     1.000000|
+|Supplier2|1.000000|     1.000000|
+|Supplier3|1.002937|     1.002939|
+|Supplier4|1.000000|     1.000000|
+
 ```C#
 using System;
 using System.IO;
