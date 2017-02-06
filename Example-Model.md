@@ -21,7 +21,7 @@ This example looks at the effect of a 5 % price shock on one supplier in a secto
 |Retail   |        |     1.000731|
 |Supplier1|1.000000|     1.000000|
 |Supplier2|1.000000|     1.000000|
-|Supplier3|1.002937|     1.002939|
+|Supplier3|0.971395|     1.019965|
 |Supplier4|1.000000|     1.000000|
 
 ## Code
