@@ -137,7 +137,7 @@ public static class Program
         // This result does not have an interpretation. The simplex is instructed to 
         // repeatedly pass a price vector populated with numbers strictly greater than 
         // 0.0 and strictly less than 1.0 to the function, and attempt to minimize the 
-        // sum of these prices multiplied by the market shares.
+        // sum of the product of the prices and market shares.
 
         // In a real model, the function might instead calculate a price for each 
         // element, each nest, and each sector. Then return some aggregation of those 
