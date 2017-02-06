@@ -6,3 +6,4 @@
  * [Data](https://github.com/austindrenski/AD.PartialEquilibriumApi/wiki/Model-Description#2-data) 
  * [Functions](https://github.com/austindrenski/AD.PartialEquilibriumApi/wiki/Model-Description#3-functions) 
 * [Example Model](https://github.com/austindrenski/AD.PartialEquilibriumApi/wiki/Example-Model)
+* [References](https://github.com/austindrenski/AD.PartialEquilibriumApi/wiki/References)
