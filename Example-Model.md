@@ -1,4 +1,5 @@
 This example looks at the effect of a 5 % price shock on one supplier in a sector where four suppliers initially have equal market shares.
+
                  -------------------
                        Retail       
                  -------------------
