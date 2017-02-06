@@ -1,4 +1,4 @@
-This example looks at the effect of a 1.0% price shock on one supplier in a sector where four suppliers initially have equal market shares.
+This example looks at the effect of a 1 % price shock on one supplier in a sector where four suppliers initially have equal market shares.
 * [Inputs](https://github.com/austindrenski/AD.PartialEquilibriumApi/wiki/Example-Model#inputs)
 * [Results](https://github.com/austindrenski/AD.PartialEquilibriumApi/wiki/Example-Model#results)
 * [Code](https://github.com/austindrenski/AD.PartialEquilibriumApi/wiki/Example-Model#code)
