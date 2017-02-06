@@ -5,3 +5,4 @@
  * [Structure](https://github.com/austindrenski/AD.PartialEquilibriumApi/wiki/Model-Description#1-structure)
  * [Data](https://github.com/austindrenski/AD.PartialEquilibriumApi/wiki/Model-Description#2-data) 
  * [Functions](https://github.com/austindrenski/AD.PartialEquilibriumApi/wiki/Model-Description#3-functions) 
+* [Example Model](https://github.com/austindrenski/AD.PartialEquilibriumApi/wiki/Example-Model)
