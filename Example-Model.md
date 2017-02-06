@@ -19,6 +19,7 @@ This example looks at the effect of a 1.0% price shock on one supplier in a sect
 |Supplier3|1.002937|     1.002939|
 |Supplier4|1.000000|     1.000000|
 
+## Code
 ```C#
 using System;
 using System.IO;
@@ -156,8 +157,8 @@ namespace AD.PartialEquilibriumApi.Example
 }
 ```
 
+## Console output
 ```XML
-Console output:
 -----------------------------------------------------------------------------------------
 > i =   0: [  3e00, 9e01, 1e02, 7e01, 3e01 ] = 7e04
 > i =  10: [ 5e-01, 8e01, 9e01, 8e01, 4e01 ] = 3e01
