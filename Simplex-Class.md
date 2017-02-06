@@ -1,1 +1,0 @@
-The Simplex class in this library is adapted from a design demonstrated by Dr. James McCaffrey "Test Run - Amoeba Method Optimization using C#", June 2013. The original implementation can be found here: [https://msdn.microsoft.com/en-us/magazine/dn201752.aspx](https://msdn.microsoft.com/en-us/magazine/dn201752.aspx).
