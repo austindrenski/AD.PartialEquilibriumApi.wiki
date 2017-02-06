@@ -29,12 +29,12 @@ This example looks at the effect of a 5 % price shock on one supplier in a secto
 |Shock (only Supplier3)    | 0.05|
 
 ## Results (Baseline == 1.0)
-|Supplier |ConsumerPrice|ProducerPrice|ConsumerPriceIndex|
+|Supplier |ProducerPrice|ConsumerPrice|ConsumerPriceIndex|
 |:--------|:-----------:|:-----------:|:----------------:|
 |Retail   |             |             |            1.0099|
 |Supplier1|       1.0032|       1.0032|                  |
 |Supplier2|       1.0032|       1.0032|                  |
-|Supplier3|       1.0308|       0.9817|                  |                  |
+|Supplier3|       0.9817|       1.0308|                  |                  |
 |Supplier4|       1.0032|       1.0032|                  |
 
 ## Code
