@@ -129,6 +129,7 @@ namespace AD.PartialEquilibriumApi.Example
             Console.WriteLine("-----------------------------------------------------------------------------------------");
             XmlWriterSettings settings = new XmlWriterSettings
             {
+                Encoding = Encoding.UTF8,
                 Indent = true,
                 NewLineOnAttributes = true
             };
@@ -241,7 +242,7 @@ namespace AD.PartialEquilibriumApi.Example
 > i = 980: [  1e00,  1e00,  1e00,  1e00, 1e01 ] = 2e-05
 > i = 990: [  1e00,  1e00,  1e00,  1e00, 1e01 ] = 9e-06
 -----------------------------------------------------------------------------------------
-<?xml version="1.0" encoding="IBM437"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <Retail
   ElasticityOfSubstitution="4"
   ElasticityOfSupply="5"
