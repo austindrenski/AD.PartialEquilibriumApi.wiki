@@ -8,7 +8,7 @@ This example looks at the effect of a 1.0% price shock on one supplier in a sect
 |Initial price             | 1.00|
 |Current price             | 1.00|
 |Market share              | 0.25|
-|Shock (only Supplier3     | 0.01|
+|Shock (only Supplier3)    | 0.01|
 
 ```C#
 using System;
