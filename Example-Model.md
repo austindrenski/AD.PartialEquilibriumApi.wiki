@@ -28,7 +28,7 @@ This example looks at the effect of a 5 % price shock on one supplier in a secto
 |Market share              | 0.25|
 |Shock (only Supplier3)    | 0.05|
 
-## Results (Baseline == 1.0)
+## Results (Baseline == 1.0000)
 |Supplier |ProducerPrice|ConsumerPrice|ConsumerPriceIndex|
 |:--------|:-----------:|:-----------:|:----------------:|
 |Retail   |             |             |            1.0099|
