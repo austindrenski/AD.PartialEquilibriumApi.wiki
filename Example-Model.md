@@ -111,19 +111,10 @@ namespace AD.PartialEquilibriumApi.Example
             model.CalculateRootMarketEquilibrium();
 
             // Print the results.
-            Console.WriteLine("-------------------------");
-            foreach (XElement item in model.DescendantsAndSelf().Reverse())
-            {
-                Console.WriteLine();
-                Console.WriteLine($"Name: {item.Name}");
-                foreach (XAttribute attribute in item.Attributes())
-                {
-                    Console.WriteLine(attribute);
-                }
-            }
+            Console.WriteLine("-----------------------------------------------------------------------------------------");
             Console.WriteLine();
             Console.WriteLine(model);
-            Console.WriteLine("-------------------------");
+            Console.WriteLine("-----------------------------------------------------------------------------------------");
             Console.ReadLine();
         }
 
@@ -178,66 +169,6 @@ namespace AD.PartialEquilibriumApi.Example
 ...
 > i = 990: [  1e00, 8e01, 9e01, 7e01, 4e01 ] = 8e-02
 -------------------------
-
-Name: Retail
-ElasticityOfSubstitution="4"
-ElasticityOfSupply="5"
-ElasticityOfDemand="-1"
-InitialPrice="1"
-CurrentPrice="1"
-MarketShare="1"
-Shock="0"
-ShockedPrice="1"
-PriceIndex="1.0007311534043639"
-MarketEquilibrium="0.0757220266173961"
-
-Name: Supplier1
-ElasticityOfSubstitution="4"
-ElasticityOfSupply="5"
-ElasticityOfDemand="-1"
-InitialPrice="1"
-CurrentPrice="1"
-MarketShare="0.25"
-Shock="0.05"
-ShockedPrice="1.05"
-PriceIndex="1.0007311534043639"
-MarketEquilibrium="0.27408649814014252"
-
-Name: Supplier2
-ElasticityOfSubstitution="4"
-ElasticityOfSupply="5"
-ElasticityOfDemand="-1"
-InitialPrice="1"
-CurrentPrice="1"
-MarketShare="0.25"
-Shock="0"
-ShockedPrice="1"
-PriceIndex="1.0007311534043639"
-MarketEquilibrium="-0.0021950643598578345"
-
-Name: Supplier3
-ElasticityOfSubstitution="4"
-ElasticityOfSupply="5"
-ElasticityOfDemand="-1"
-InitialPrice="1"
-CurrentPrice="1.0029375160196059"
-MarketShare="0.25"
-Shock="0"
-ShockedPrice="1.0029375160196059"
-PriceIndex="1.0007311534043639"
-MarketEquilibrium="0.024268941871905203"
-
-Name: Supplier4
-ElasticityOfSubstitution="4"
-ElasticityOfSupply="5"
-ElasticityOfDemand="-1"
-InitialPrice="1"
-CurrentPrice="1"
-MarketShare="0.25"
-Shock="0"
-ShockedPrice="1"
-PriceIndex="1.0007311534043639"
-MarketEquilibrium="-0.0021950643598578345"
 
 <Retail ElasticityOfSubstitution="4" 
         ElasticityOfSupply="5" 
