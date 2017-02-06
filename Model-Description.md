@@ -139,11 +139,11 @@ public static class Program
         // 0.0 and strictly less than 1.0 to the function, and attempt to minimize the 
         // sum of these prices multiplied by the market shares.
 
-        // In a real model, the function might instead calculate a price for each element, 
-        // each nest, and each sector. Then return some aggregation of those prices to 
-        // the simplex. The takeaway is that any method call can be embedded inside of the 
-        // Func<double[], double>, allowing for complicated LINQ queries to traverse the 
-        // model for specific values.
+        // In a real model, the function might instead calculate a price for each 
+        // element, each nest, and each sector. Then return some aggregation of those 
+        // prices to the simplex. The takeaway is that any method call can be embedded 
+        // inside of the Func<double[], double>, allowing for complicated LINQ queries 
+        // to traverse the model for specific values.
     }
 }
 ```
