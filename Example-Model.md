@@ -24,11 +24,10 @@ This example looks at the effect of a 5 % price shock on one supplier in a secto
 |Elasticity of supply      | 5.00|
 |Elasticity of demand      |-1.00|
 |Initial price             | 1.00|
-|Current price             | 1.00|
 |Market share              | 0.25|
 |Shock (only Supplier3)    | 0.05|
 
-## Results (Baseline == 1.0000)
+## Results
 |Supplier |ProducerPrice|ConsumerPrice|ConsumerPriceIndex|
 |:--------|:-----------:|:-----------:|:----------------:|
 |Retail   |             |             |            1.0099|
@@ -174,12 +173,12 @@ namespace AD.PartialEquilibriumApi.Example
             string csv = Path.ChangeExtension(Path.GetTempFileName(), ".csv");
             using (StreamWriter writer = new StreamWriter(csv))
             {
-                writer.WriteLine("ElasticityOfSubstitution,ElasticityOfSupply,ElasticityOfDemand,InitialPrice,ConsumerPrice,InitialMarketShare,Shock");
-                writer.WriteLine("4,5,-1,1.0,1.0,1.00,0.00");
-                writer.WriteLine("4,5,-1,1.0,1.0,0.25,0.00");
-                writer.WriteLine("4,5,-1,1.0,1.0,0.25,0.00");
-                writer.WriteLine("4,5,-1,1.0,1.0,0.25,0.05");
-                writer.WriteLine("4,5,-1,1.0,1.0,0.25,0.00");
+                writer.WriteLine("ElasticityOfSubstitution,ElasticityOfSupply,ElasticityOfDemand,InitialPrice,InitialMarketShare,Shock");
+                writer.WriteLine("4,5,-1,1.0,1.00,0.00");
+                writer.WriteLine("4,5,-1,1.0,0.25,0.00");
+                writer.WriteLine("4,5,-1,1.0,0.25,0.00");
+                writer.WriteLine("4,5,-1,1.0,0.25,0.05");
+                writer.WriteLine("4,5,-1,1.0,0.25,0.00");
             }
             return new DelimitedFilePath(csv, ',');
         }
