@@ -110,7 +110,9 @@ public static class Program
                     items[i].SetAttributeValue("Price", x[i]);
                 }
                 return model.Elements()
-                            .Select(y => (double) y.Attribute("Price") * (double) y.Attribute("MarketShare"))
+                            .Select(y => (double) y.Attribute("Price") 
+                                         * 
+                                         (double) y.Attribute("MarketShare"))
                             .Select(y => y * y)
                             .Sum();      
             };
@@ -132,13 +134,15 @@ public static class Program
 
         // result.Value == 0.032317945744046984
 
-        // This result does not have an interpretation. The simplex is instructed to repeatedly pass a price vector  
-        // populated with numbers strictly greater than 0.0 and strictly less than 1.0 to the function, and attempt to 
-        // minimize the sum of these prices multiplied by the market shares.
+        // This result does not have an interpretation. The simplex is instructed to 
+        // repeatedly pass a price vector populated with numbers strictly greater than 
+        // 0.0 and strictly less than 1.0 to the function, and attempt to minimize the 
+        // sum of these prices multiplied by the market shares.
 
-        // In a real model, the function might instead calculate a price for each element, each nest, and each sector. 
-        // Then return some aggregation of those prices to the simplex. The takeaway is that any method call can be 
-        // embedded inside of the Func<double[], double>, allowing for complicated LINQ queries to traverse the model
+        // In a real model, the function might instead calculate a price for each element, 
+        // each nest, and each sector. Then return some aggregation of those prices to the 
+        // simplex. The takeaway is that any method call can be embedded inside of the 
+        // Func<double[], double>, allowing for complicated LINQ queries to traverse the model
         // for specific values.
     }
 }
