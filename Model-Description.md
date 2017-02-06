@@ -64,7 +64,11 @@ Price,MarketShare
 1.0,0.50
 1.0,0.50
 ```
-ModelData.csv will be read into the model, creating:
+ModelData.csv will be read into the model using:
+```C#
+AD.PartialEquilibriumApi.DefineAttributeData(this XElement, DelimitedFilePath)
+```
+Generating:
 ```XML
 <!--- ModelStructure.xml + ModelData.xsv --->
 <?xml version="1.0" encoding="UTF-8"?>
@@ -80,3 +84,63 @@ ModelData.csv will be read into the model, creating:
     <SecondUpstream2 Price="1.0" MarketShare="0.50" />
 </Downstream1>
 ```
+
+## Equations
+The equations defining a model will vary with application. The AD.PartialEquilibriumApi defines basic functions for aggregating a model similar to the example.
+```C#
+public static class Program
+{
+    public static void Main(string[] args)
+    {
+        // Define files from command line arguments
+        XmlFilePath structureFile = args[0];
+        DelimitedFilePath dataFile = args[1];
+
+        // Read the model description and data into an XElement
+        XElement model = XElement.Load(structureFile)
+                                 .DefineAttributeData(dataFile);
+
+        // Define a function that calculates something from the model
+        Func<double[], double> function = 
+            x =>
+            {
+                XElement[] items = model.Elements().ToArray();
+                for (int i = 0; i < items.Length; i++)
+                {
+                    items[i].SetAttributeValue("Price", x[i]);
+                }
+                return model.Elements()
+                            .Select(y => (double) y.Attribute("Price") * (double) y.Attribute("MarketShare"))
+                            .Select(y => y * y)
+                            .Sum();      
+            };
+
+        // Define simplex
+        Simplex simplex = 
+            new Simplex(
+                numberOfSolutions: 9, 
+                dimensions: 9, 
+                lowerBound: 0, 
+                upperBound: 1, 
+                maximumIterations: 1000, 
+                objectiveFunction: function
+            );
+
+        // Solve simplex
+        Solution result = simplex.Solve();
+        Console.WriteLine($"result.Value == {result.Value}");
+
+        // result.Value == 0.032317945744046984
+
+        // This result does not have an interpretation. The simplex is instructed to repeatedly pass a price vector  
+        // populated with numbers strictly greater than 0.0 and strictly less than 1.0 to the function, and attempt to 
+        // minimize the sum of these prices multiplied by the market shares.
+
+        // In a real model, the function might instead calculate a price for each element, each nest, and each sector. 
+        // Then return some aggregation of those prices to the simplex. The takeaway is that any method call can be 
+        // embedded inside of the Func<double[], double>, allowing for complicated LINQ queries to traverse the model
+        // for specific values.
+    }
+}
+```
+
