@@ -16,8 +16,8 @@ This example looks at the effect of a 1.0% price shock on one supplier in a sect
 |Shock (only Supplier3)    | 0.01|
 
 ## Results
-|Supplier |   Price|Price & Shock|
-|:--------|-------:|------------:|
+|Supplier |Price   |Price & Shock|
+|:--------|:------:|:-----------:|
 |Retail   |        |     1.000731|
 |Supplier1|1.000000|     1.000000|
 |Supplier2|1.000000|     1.000000|
